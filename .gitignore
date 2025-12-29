@@ -1,0 +1,4 @@
+# Ignore local libdevice symlink
+libdevice.10.bc
+# Ignore dataset files
+/samples
